@@ -1474,3 +1474,329 @@
     font-size: 12px;
   }
 }
+
+/* ——— OptiCloud additions ——— */
+
+/* Logo cloud eyebrow */
+.lp-logo-eyebrow {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--lp-muted);
+  margin: 0 0 20px;
+}
+
+/* New CustomerLogos grid */
+.lp-loved-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--lp-muted);
+  margin: 0 0 12px;
+}
+
+.lp-loved-grid-company {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+
+.lp-loved-cell-company {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  place-items: unset !important;
+  padding: 20px 24px !important;
+  min-height: 80px !important;
+  background: #fff !important;
+  border: 1px solid var(--lp-line) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  transition: box-shadow 0.2s;
+}
+
+.lp-loved-cell-company:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.lp-loved-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.lp-loved-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lp-loved-info strong {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--lp-ink-strong);
+}
+
+.lp-loved-info span {
+  font-size: 12px;
+  color: var(--lp-muted-2);
+}
+
+/* Terraform code window additions */
+.lp-code-tf {
+  color: #a3e635 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+
+.lp-code-finding-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: rgba(251, 67, 44, 0.08);
+  border-top: 1px solid rgba(251, 67, 44, 0.15);
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.lp-finding-pill {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.lp-finding-high {
+  background: #ef4444;
+  color: #fff;
+}
+
+.lp-finding-action {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid rgba(251, 67, 44, 0.5);
+  color: #fb432c;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lp-finding-action:hover {
+  background: rgba(251, 67, 44, 0.1);
+}
+
+/* Stats row */
+.lp-stats-row {
+  width: min(100%, 1172px);
+  margin: 0 auto 48px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.lp-stat-card {
+  background: #fff;
+  border: 1px solid var(--lp-line);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.lp-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lp-stat-top strong {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--lp-ink-strong);
+  letter-spacing: -1px;
+}
+
+.lp-stat-trend {
+  font-size: 12px;
+  font-weight: 700;
+  color: #16a34a;
+  background: #dcfce7;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.lp-stat-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--lp-ink);
+}
+
+.lp-stat-sub {
+  font-size: 12px;
+  color: var(--lp-muted);
+}
+
+/* Breakdown bar chart */
+.lp-breakdown-panel {
+  width: min(100%, 1172px);
+  margin: 32px auto 0;
+  background: #fff;
+  border: 1px solid var(--lp-line);
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.lp-breakdown-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.lp-breakdown-header strong {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--lp-ink);
+}
+
+.lp-breakdown-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lp-breakdown-row {
+  display: grid;
+  grid-template-columns: 48px 1fr 40px 72px;
+  align-items: center;
+  gap: 16px;
+}
+
+.lp-breakdown-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--lp-ink-strong);
+}
+
+.lp-breakdown-track {
+  background: #f4f4f5;
+  border-radius: 100px;
+  height: 8px;
+  overflow: hidden;
+}
+
+.lp-breakdown-fill {
+  height: 100%;
+  border-radius: 100px;
+  background: var(--lp-grad);
+  transition: width 0.6s ease;
+}
+
+.lp-breakdown-pct {
+  font-size: 13px;
+  color: var(--lp-muted);
+  text-align: right;
+}
+
+.lp-breakdown-cost {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--lp-ink-strong);
+  text-align: right;
+}
+
+/* Testimonials updates */
+.lp-testimonials-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 56px;
+}
+
+.lp-testimonials-header h2 {
+  font-size: clamp(32px, 4.5vw, 54px);
+  line-height: 1.17;
+  margin-bottom: 12px;
+}
+
+.lp-testimonials-header p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--lp-muted-2);
+}
+
+.lp-testimonials-3col {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.lp-quote-stars {
+  font-size: 18px;
+  color: #fb432c;
+  letter-spacing: 2px;
+}
+
+.lp-feedback-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--lp-grad);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* Responsive additions */
+@media (max-width: 1100px) {
+  .lp-stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lp-testimonials-3col {
+    grid-template-columns: 1fr !important;
+  }
+
+  .lp-loved-grid-company {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .lp-stats-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .lp-breakdown-panel {
+    padding: 20px 16px;
+  }
+
+  .lp-breakdown-row {
+    grid-template-columns: 40px 1fr 36px 60px;
+    gap: 10px;
+  }
+
+  .lp-loved-grid-company {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .lp-stats-row {
+    grid-template-columns: 1fr;
+  }
+}
