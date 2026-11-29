@@ -1,40 +1,63 @@
+const testimonials = [
+  {
+    quote:
+      "OptiCloud flagged $1,200/month in idle RDS instances within minutes of uploading our Terraform config. That's savings we simply wouldn't have found manually.",
+    name: "Arjun Mehta",
+    role: "Senior DevOps Engineer",
+    company: "FinEdge Technologies",
+    initials: "AM",
+    color: "#fb432c",
+  },
+  {
+    quote:
+      "The AI-generated diffs are incredibly actionable — it shows exactly what to change in Terraform, not just what's wrong. Our AWS bill dropped 34% in one sprint.",
+    name: "Priya Kapoor",
+    role: "Platform Engineer",
+    company: "Cloudnova SaaS",
+    initials: "PK",
+    color: "#6366f1",
+  },
+  {
+    quote:
+      "We use OptiCloud before every infra release. It caught oversized ECS tasks and unattached EBS volumes we'd been paying for since last quarter.",
+    name: "David Chen",
+    role: "Infrastructure Lead",
+    company: "Stackwise Labs",
+    initials: "DC",
+    color: "#0ea5e9",
+  },
+];
+
 export function Testimonials() {
   return (
     <section className="lp-testimonials">
-      <div className="lp-testimonials-grid">
-        <article className="lp-quote">
-          <div className="lp-quote-mark lp-quote-mark-lavender" aria-hidden="true">
-            <span className="lp-iso lp-iso-back" />
-            <span className="lp-iso lp-iso-front" />
-          </div>
-          <p>
-            OptiCloud helped us identify $618 in monthly savings across our AWS infrastructure. The Terraform analysis caught oversized instances we would have missed.
-          </p>
-          <div className="lp-quote-author">
-            <span className="lp-feedback-icon">P</span>
-            <div>
-              <strong>Platform Engineering Team</strong>
-              <span>Production workloads · 42 resources</span>
+      <div className="lp-testimonials-header">
+        <h2>Trusted by infrastructure teams</h2>
+        <p>See what engineering teams are saying about OptiCloud.</p>
+      </div>
+      <div className="lp-testimonials-grid lp-testimonials-3col">
+        {testimonials.map((t) => (
+          <article className="lp-quote" key={t.name}>
+            <div className="lp-quote-stars" aria-hidden="true">
+              {"★★★★★"}
             </div>
-          </div>
-        </article>
-
-        <article className="lp-quote">
-          <div className="lp-quote-mark lp-quote-mark-dark" aria-hidden="true">
-            <span className="lp-iso lp-iso-back" />
-            <span className="lp-iso lp-iso-front" />
-          </div>
-          <p>
-            The AI-powered recommendations are clear and actionable. We reduced our EBS storage costs by right-sizing unattached volumes without any downtime.
-          </p>
-          <div className="lp-quote-author">
-            <span className="lp-feedback-icon">D</span>
-            <div>
-              <strong>DevOps Team</strong>
-              <span>Staging environment · 24 resources</span>
+            <p>{t.quote}</p>
+            <div className="lp-quote-author">
+              <span
+                className="lp-feedback-icon"
+                style={{ background: t.color }}
+              >
+                {t.initials}
+              </span>
+              <div>
+                <strong>{t.name}</strong>
+                <span>
+                  {t.role} · {t.company}
+                </span>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
+        ))}
       </div>
     </section>
   );
